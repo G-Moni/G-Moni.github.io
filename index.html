@@ -108,7 +108,8 @@ const AREAS=[
 {name:'Health and Wellbeing',ids:['neersathi','shift-end']}];
 const V={
 home(){return [`<h1>Moni Gupta</h1>
-<p>I lead AI adoption programs for educators, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer. 12+ years across EdTech, legal tech and public programs. Gold Medalist in M.A. English Literature, LL.M. in intellectual property. <a href="#about">More</a></p>
+<p>I lead AI adoption programs for educators, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer. 12+ years across EdTech, legal tech and public programs.</p>
+<p>I am a Gold Medalist in English Literature who followed words into the law, with an LL.M. in intellectual property, and a passionate voice-over artist who gives them a voice. <a href="#about">More</a></p>
 <p>Responsible AI comes first in all of it: consent, data protection, copyright and a human in the loop.</p>
 <div class="links"><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a><a href="https://claude.ai/artifact/FYVsM8jBJGMhrqmp52J7kp">Portfolio</a></div>
 <h2 id="areas">Focus areas</h2><div class="areas">${AREAS.map(a=>`<div><h3>${esc(a.name)}</h3><ul>${a.ids.map(i=>P.find(p=>p.id===i)).filter(Boolean).map(p=>`<li><a href="#p-${p.id}">${esc(p.t)}</a></li>`).join('')}</ul></div>`).join('')}</div>
