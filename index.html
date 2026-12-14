@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moni Gupta projects</title>
+<meta name="claude:search" content="A minimal, text-first personal website in the style AI company leaders use for their own sites: a name, a short bio, then plain lists of projects by area, each linking to its own page with the problem, what was built, tools, outcome and links. Quiet serif type on off-white, no images.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fcfbf8,#121212);--ink:light-dark(#1b1b1b,#e8e6e1);--mute:light-dark(#6b6862,#a19e97);--line:light-dark(#e6e3dc,#2a2a2a);--link:light-dark(#1f3fbf,#9fb2ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
+.wrap{max-width:700px;margin:0 auto;padding:clamp(28px,6vw,72px) 22px 64px}
+header.top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font:500 15px Inter,system-ui,sans-serif;margin-bottom:clamp(36px,7vw,72px)}
+header.top a{color:var(--ink);text-decoration:none}
+header.top nav{display:flex;gap:18px}
+header.top nav a{color:var(--mute);padding:8px 0}
+header.top nav a:hover,header.top nav a.on{color:var(--ink)}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+h1{font-weight:600;font-size:clamp(34px,6vw,44px);line-height:1.1;letter-spacing:-.01em;margin:0 0 18px;text-wrap:balance}
+h3{font:500 13px/1.4 Inter,system-ui,sans-serif;color:var(--mute);margin:22px 0 2px;letter-spacing:.02em}
+h2{font:600 22px/1.3 "Source Serif 4",Georgia,serif;margin:44px 0 6px}
+p{margin:0 0 16px}
+.meta,.lead2,.small{font:15px/1.5 Inter,system-ui,sans-serif;color:var(--mute)}
+.lead2{margin-top:-2px;margin-bottom:10px}
+.links{font:500 15px Inter,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:6px}
+ul.items{list-style:none;margin:0;padding:0}
+ul.items li{padding:9px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+ul.items li span{font:14px Inter,system-ui,sans-serif;color:var(--mute);white-space:nowrap;text-align:right}
+ul.plain{margin:0 0 16px;padding-left:20px}ul.plain li{margin-bottom:6px}
+.back{font:500 15px Inter,system-ui,sans-serif;display:inline-block;margin-bottom:22px;padding:6px 0}
+article h2{font-size:19px;margin-top:30px}
+.pn{display:flex;justify-content:space-between;gap:20px;margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font:15px/1.4 Inter,system-ui,sans-serif}
+.pn a:last-child{text-align:right}
+footer{margin-top:64px;padding-top:16px;border-top:1px solid var(--line);font:14px/1.5 Inter,system-ui,sans-serif;color:var(--mute)}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+@media(max-width:520px){body{font-size:18px}ul.items li{flex-direction:column;gap:2px}ul.items li span{text-align:left;white-space:normal}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a href="#home">Moni Gupta</a><nav id="nav" aria-label="Pages"></nav></header>
+<main id="main" tabindex="-1"></main>
+<footer>Every project keeps people first: consent, data protection, copyright and a human checking the output. Built with Claude, without writing code.</footer>
+</div>
+<script>
+{
+const YT='https://www.youtube.com/watch?v=',CH='https://www.youtube.com/@gmoni_aiguide/playlists',NL='https://www.linkedin.com/in/gmoni55ai/recent-activity/newsletter/';
+const SEC=[
+{id:'programs',name:'Programs',lead:'AI adoption at scale, from the first sign-up to weekly use.'},
+{id:'teaching',name:'Teaching',lead:'Video series and training kits that help teachers and learners use AI well.'},
+{id:'writing',name:'Writing',lead:'Newsletters, research and LLM projects.',groups:['Newsletters','Research and guides','LLM projects']},
+{id:'voice',name:'Voice and Media',lead:'Podcast, voice-over and video work.'},
+{id:'apps',name:'Apps and Tools',lead:'Working apps and tools I designed and built with AI, as a non-developer.'}];
+const P=[
+{id:'gemini-rollout',s:'programs',t:'Statewide Gemini rollout for educators',w:'Jun – Oct 2026',st:'live',sum:'Took a state\'s educators and universities from Gemini sign-ups towards regular use.',pr:'Educators and higher-education institutions across a state had access to Gemini, but a sign-up does not mean a teacher uses AI in class.',b:'I led the Google AI Educator Series rollout, guided by a 5-layer AI maturity roadmap for schools and higher-education institutions.',tools:['Gemini','Google for Education'],o:['50,000+ educator registrations','14,000+ educators across 43 DIETs','80+ higher-education accounts','1,000+ attendees at the IIT Bombay launch'],l:[{l:'Gemini in Action, edition 3',u:'https://www.linkedin.com/pulse/edition-3-google-ai-educator-series-maharashtra-madhya-moni-gupta--a8nvc'}]},
+{id:'mission-1000',s:'programs',t:'AI Literacy Mission 1000',w:'Jul 2025 – May 2026',st:'live',sum:'A grassroots AI literacy mission for teachers and students.',pr:'Many teachers and students had never used an AI tool and had no one to show them how.',b:'A grassroots AI literacy initiative, run under my Mentor of Change role with Atal Innovation Mission, NITI Aayog, with a recorded episode series.',tools:['Gemini','YouTube'],o:['200+ sessions','65% attendance conversion'],l:[{l:'Watch episode 1',u:YT+'PZ5f9XVTo9M'}]},
+{id:'ai-champions',s:'programs',t:'Rural K12: the 5 AI Champions model',w:'Jan 2024 – present',st:'live',sum:'Five AI champions in each rural school community.',pr:'In rural schools, AI use fades when it depends on a single trained teacher.',b:'A model with five AI champions in each school community, so that AI use is shared and lasts.',tools:['Gemini','YouTube'],l:[{l:'Watch episode 8',u:YT+'nY6kdQvfnm8'}]},
+{id:'atl',s:'programs',t:'Gamified AI prototyping in Atal Tinkering Labs',w:'Jan 2024 – present',st:'live',sum:'Moved school labs from passive search to hands-on AI prototyping.',pr:'Students in school labs used AI mostly to search, not to make things.',b:'Gamified AI prototyping sessions in Atal Tinkering Labs, with students building their own AI apps.',o:['1,000+ students','100+ educators trained','50% rise in STEM participation','10+ student-built AI apps'],l:[{l:'Case study in my portfolio',u:'https://claude.ai/artifact/FYVsM8jBJGMhrqmp52J7kp'}]},
+{id:'vision-ias',s:'programs',t:'AI learning products at Vision IAS',w:'Jan 2021 – Jun 2025',st:'live',sum:'Mentorship, test analysis, mini-test and knowledge products for 1M+ learners.',pr:'Exam aspirants needed faster feedback on tests and better mentoring, at very large scale.',b:'The Lakshya mentorship platform, post-test analysis dashboards, a mini-test LMS and a knowledge management system in 5 formats.',o:['1M+ learners','+35% exam readiness on Lakshya','Test analysis in 4.8 seconds, down from 48 hours','+50% test participation on mini-tests','22–25% P&L improvement'],l:[{l:'Product screens in my portfolio',u:'https://claude.ai/artifact/FYVsM8jBJGMhrqmp52J7kp'}]},
+{id:'rollout-case',s:'writing',g:'Research and guides',t:'From sign-ups to weekly use: rollout case study',w:'Dec 2026',st:'req',sum:'How a statewide educator rollout turns registrations into weekly AI use.',pr:'Most AI training reports count completions, not whether people keep using AI.',b:'A case study of a statewide educator rollout, written around weekly use rather than sign-ups.',tools:['Google Docs']},
+{id:'tracker',s:'apps',t:'AI training adoption tracker',w:'Dec 2026',st:'req',sum:'A template that follows each institution from trained to weekly use.',pr:'Program teams lose sight of what happens after a training session ends.',b:'A tracker template that follows each institution from training to weekly use.',tools:['Google Sheets']},
+{id:'pg-beneficial',s:'writing',g:'Research and guides',t:'Prompt Guide for Beneficial Deployments',w:'Nov 2026 – present',st:'prod',sum:'Prompts for NGOs and public programs using AI for social good.',pr:'NGOs and public programs want to use AI but rarely have prompts written for their work.',b:'A prompt guide for social-impact teams, in progress.'},
+{id:'india-ai',s:'teaching',t:'India AI for Education',w:'Jan – May 2026 · 15 parts',st:'live',sum:'India\'s own AI tools and missions, explained for teachers.',pr:'Teachers hear about global AI tools but rarely about the ones India is building for them.',b:'A 15-part video series on India\'s AI tools and missions for teachers.',tools:['YouTube'],l:[{l:'Watch the full series',u:YT+'xQxT4Jgaw_I'}]},
+{id:'canva',s:'teaching',t:'Canva for Education',w:'Jan – Jun 2025 · 36 parts',st:'live',sum:'Canva for teachers, from basics to classroom activities.',pr:'Teachers wanted to make engaging material quickly without design skills.',b:'A 36-part teacher training series on Canva for Education.',tools:['Canva','YouTube'],l:[{l:'Channel playlists',u:CH}]},
+{id:'gemini-edu',s:'teaching',t:'Gemini for Education: K12 and higher education',w:'Jun – Oct 2026',st:'live',sum:'Gemini for school and university teachers and learners.',pr:'Schools and universities needed practical, classroom-ready ways to use Gemini.',b:'A video series on Gemini for K12 and higher education.',tools:['Gemini','YouTube'],l:[{l:'Channel playlists',u:CH}]},
+{id:'chatgpt-edu',s:'teaching',t:'ChatGPT for Education',w:'Oct 2025 – May 2026',st:'live',sum:'A teacher training series on ChatGPT.',pr:'Teachers were using ChatGPT without guidance on good and responsible use.',b:'A teacher training video series on ChatGPT for education.',tools:['ChatGPT','YouTube'],l:[{l:'Channel playlists',u:CH}]},
+{id:'cwc',s:'teaching',t:'Coding Without Code with Claude',w:'Dec 2026 – present',st:'prod',sum:'How non-technical professionals build real tools with Claude.',pr:'Non-technical professionals think building tools needs coding.',b:'A video series, "Build Without Code: Claude for Non-Tech", showing real builds step by step.',tools:['Claude','YouTube']},
+{id:'storybooks',s:'teaching',t:'Gemini storybooks for young children',w:'Jul – Oct 2026',st:'live',sum:'Illustrated stories that teach AI basics.',pr:'Young children meet AI early, but most explanations are written for adults.',b:'Illustrated storybooks made with Gemini that teach AI basics.',tools:['Gemini','YouTube'],l:[{l:'Watch a storybook',u:YT+'NKZI5pbXGjg'}]},
+{id:'upsc-notebook',s:'writing',g:'LLM projects',t:'Gemini notebook for UPSC aspirants',st:'live',sum:'A study companion for UPSC preparation.',pr:'UPSC aspirants work through a very large syllabus on their own.',b:'A shared Gemini notebook that works as a study companion.',tools:['Gemini'],l:[{l:'Open the notebook',u:'https://notebook.google.com/notebook/8039ee7e-e95e-4d6c-82b5-4184df9bc5e2'}]},
+{id:'prompt-guide',s:'writing',g:'Research and guides',t:'Prompt Guide for Educators',w:'Jul 2024 – Mar 2025',st:'live',sum:'Ready-to-use prompts for teachers.',pr:'Teachers spend time writing prompts from scratch for the same tasks.',b:'A prompt guide that teachers can copy from and adapt.',tools:['Google Docs'],l:[{l:'Open the guide',u:'https://docs.google.com/document/d/1ZWP-2yUUmajCtNUBbKwTpPVmlkokzLLd-lGljN2RsrM/edit'}]},
+{id:'ttt-kit',s:'teaching',t:'AI Fluency train-the-trainer kit',w:'Dec 2026',st:'req',sum:'A kit for master trainers who run AI fluency sessions with teachers.',pr:'Scaling AI training needs trainers, not only trainees.',b:'A train-the-trainer kit for AI fluency sessions with teachers.',tools:['Google Docs']},
+{id:'dictionary',s:'teaching',t:'AI Dictionary',w:'Sep 2025 – present',st:'prod',sum:'AI terms explained in plain words.',pr:'AI jargon stops many people before they start.',b:'Short explainers of AI terms with everyday examples.'},
+{id:'avatar',s:'voice',t:'Gmoni, my GenAI avatar',w:'Nov 2025 – present',st:'live',sum:'A GenAI avatar that presents my explainers.',pr:'Recording every explainer on camera takes time I would rather spend on the content.',b:'A GenAI avatar that presents my scripts, with me reviewing every script.',l:[{l:'Meet Gmoni',u:YT+'8MIPGMDkGaY'}]},
+{id:'rd-series',s:'writing',g:'Newsletters',t:'AI Roles Decoder newsletter',w:'Dec 2026 – present',st:'prod',sum:'Each episode decodes one new AI job from real job descriptions.',pr:'New AI job titles appear every month, and few people know what the work involves.',b:'A series that reads real job descriptions and explains each role. Episode 1 decodes the Forward Deployed Engineer.'},
+{id:'rd-podcast',s:'voice',t:'AI Roles Decoding podcast',w:'Dec 2026 – present',st:'prod',sum:'A podcast on new AI roles, with short clips.',pr:'Long job descriptions are hard to take in on the go.',b:'A podcast on new AI roles, cut into short clips for social media.'},
+{id:'jd-decoder',s:'writing',g:'LLM projects',t:'JD Decoder method',w:'Dec 2026',st:'req',sum:'Turns any job description into a two-part audio brief.',pr:'Job descriptions are dense with company and industry terms.',b:'A method that turns a job description into two audios: the company and its glossary, then the role line by line.'},
+{id:'law-newsletter',s:'writing',g:'Newsletters',t:'Decoding AI Law newsletter',w:'Jan 2024 – present',st:'live',sum:'AI adoption is easy. Accountability is not.',pr:'Leaders adopt AI faster than they understand the law around it.',b:'A LinkedIn newsletter on AI accountability, digital legacy, tech law, the DPDP Act and AI agents.',tools:['LinkedIn'],l:[{l:'Read the newsletter',u:'https://www.linkedin.com/newsletters/decoding-ai-law-7450541885581922304/'},{l:'Edition 4: AI governance and the DPDP Act',u:'https://www.linkedin.com/pulse/edition-4-ai-governance-business-leaders-dpdp-act-deadline-gupta--grhic/'}]},
+{id:'copyright-panel',s:'writing',g:'LLM projects',t:'AI Authorship and Copyright Review Panel',w:'Oct 2024 – Mar 2025',st:'live',sum:'An interactive panel on who owns AI-assisted work.',pr:'Universities need a clear way to judge authorship and copyright in AI-assisted work.',b:'An interactive review panel for copyright and responsible AI training.',tools:['Claude'],l:[{l:'Open the panel',u:'https://claude.ai/artifact/LsZ8Qabxpu7FW3qBcT25jE'}]},
+{id:'legal-workflow',s:'writing',g:'LLM projects',t:'Responsible AI workflow for legal professionals',w:'Jan 2025 – present',st:'req',sum:'A step-by-step way for lawyers to use AI responsibly.',pr:'Lawyers want AI\'s speed without risking client data or wrong citations.',b:'A responsible AI workflow and training for lawyers and law students.',o:['50+ cyber law cases']},
+{id:'judgments',s:'writing',g:'LLM projects',t:'Judgment analysis workflow',st:'req',sum:'A Claude workflow that pulls key points from court judgments.',pr:'Reading long judgments every day takes hours.',b:'A Claude workflow for analysing court judgments.',tools:['Claude'],o:['5 judgments analysed a day']},
+{id:'ngo-playbook',s:'writing',g:'Research and guides',t:'Safe AI for Indian NGOs: DPDP-aware playbook',w:'Dec 2026',st:'req',sum:'How NGOs can deploy AI while respecting India\'s data protection law.',pr:'NGOs hold sensitive data about the people they serve, and the DPDP Act now applies.',b:'A deployment playbook for NGOs that puts data protection first.',tools:['Google Docs']},
+{id:'gov-videos',s:'voice',t:'AI governance laws video series',w:'Dec 2026 – present',st:'prod',sum:'Long-form videos on AI governance laws.',pr:'AI rules differ by country and change fast.',b:'A long-form video series on AI governance laws.',tools:['YouTube']},
+{id:'neersathi',s:'apps',t:'NeerSathi: smart water tracker',w:'Feb – Apr 2026',st:'live',sum:'A water-tracking app built with AI tools.',pr:'People forget to drink enough water through a busy day.',b:'A water-tracking app that I designed and built with generative AI tools.',tools:['Google Sites'],l:[{l:'Open NeerSathi',u:'https://sites.google.com/view/neersathi-smartwatertracker'}]},
+{id:'shift-end',s:'apps',t:'Shift End: Pause Room',w:'Nov 2026 – present',st:'req',sum:'An end-of-shift pause app.',pr:'People carry the stress of a work shift home.',b:'A short end-of-shift pause app.'},
+{id:'aied-newsletter',s:'writing',g:'Newsletters',t:'AI in Education newsletter',w:'Apr – Dec 2024 · 15 parts',st:'live',sum:'The AI shift in education, in 15 parts.',pr:'Educators needed one steady place to follow how AI is changing their work.',b:'A 15-part LinkedIn newsletter on AI in education.',tools:['LinkedIn'],l:[{l:'My newsletters',u:NL}]},
+{id:'gemini-action',s:'writing',g:'Newsletters',t:'Gemini in Action newsletter',st:'live',sum:'Field notes from the statewide Gemini rollout for educators.',pr:'Educators and leaders wanted to see what an AI rollout looks like on the ground.',b:'A LinkedIn newsletter with notes from the Google AI Educator Series.',tools:['LinkedIn'],l:[{l:'Read edition 3',u:'https://www.linkedin.com/pulse/edition-3-google-ai-educator-series-maharashtra-madhya-moni-gupta--a8nvc'},{l:'All my newsletters',u:NL}]},
+{id:'gita',s:'voice',t:'Bhagavad Gita Prashnottari',w:'Mar 2025 – present',st:'live',sum:'A voice-over series in my own voice.',pr:'Questions from the Gita, told simply for people today.',b:'A voice-over series in my own voice on questions from the Gita.',tools:['YouTube'],l:[{l:'Watch an episode',u:YT+'hbxqwXF2L_M'}]}
+];
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SL={live:'',prod:'in production',req:'on request'};
+const secOf=id=>SEC.find(s=>s.id===id),inSec=id=>P.filter(p=>p.s===id);
+const yr=p=>{const w=(p.w||'').split(' · ')[0];const m=w.match(/(\d{4})(?!.*\d{4})/);const end=/present/.test(w)?'now':'';const ys=(w.match(/\d{4}/g)||[]);return ys.length?(ys[0]+(end?'–now':(ys[1]&&ys[1]!==ys[0]?'–'+ys[1]:''))):''};
+const item=p=>`<li><a href="#p-${p.id}">${esc(p.t)}</a><span>${[SL[p.st],yr(p)].filter(Boolean).join(' · ')}</span></li>`;
+const V={
+home(){return [`<h1>Moni Gupta</h1>
+<p>I lead AI adoption programs for educators, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer. 12+ years across EdTech, legal tech and public programs. Gold Medalist in M.A. English Literature, LL.M. in intellectual property. <a href="#about">More</a></p>
+<p>Responsible AI comes first in all of it: consent, data protection, copyright and a human in the loop.</p>
+<div class="links"><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a><a href="https://claude.ai/artifact/FYVsM8jBJGMhrqmp52J7kp">Portfolio</a></div>
+${SEC.map(s=>`<h2 id="${s.id}">${esc(s.name)}</h2><p class="lead2">${esc(s.lead)}</p>`+(s.groups?s.groups.map(g=>`<h3>${esc(g)}</h3><ul class="items">${inSec(s.id).filter(p=>p.g===g).map(item).join('')}</ul>`).join(''):`<ul class="items">${inSec(s.id).map(item).join('')}</ul>`)).join('')}
+<h2 id="agents-list">Agents</h2><p class="lead2">Agents I build, each with a live demo on Hugging Face Spaces.</p><ul class="items"><li><a href="#agents">None published yet. How each agent will be shown</a><span>coming</span></li></ul>`,'home']},
+proj(id){const p=P.find(x=>x.id===id);if(!p)return null;const it=inSec(p.s),k=it.indexOf(p),pv=it[k-1],nx=it[k+1],s=secOf(p.s);
+return [`<a class="back" href="#home">← All projects</a><article><h1>${esc(p.t)}</h1><p class="meta">${esc(s.name)}${p.w?' · '+esc(p.w):''}${SL[p.st]?' · '+SL[p.st]:''}</p>
+<p>${esc(p.sum)}</p>
+<h2>The problem</h2><p>${esc(p.pr)}</p>
+<h2>What I built</h2><p>${esc(p.b)}</p>
+${p.o?`<h2>Outcome</h2><ul class="plain">${p.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
+${p.tools?`<h2>Tools</h2><p>${p.tools.map(esc).join(', ')}</p>`:''}
+<h2>Links</h2>${p.l?`<ul class="plain">${p.l.map(x=>`<li><a href="${esc(x.u)}">${esc(x.l)}</a></li>`).join('')}</ul>`:`<p class="small">${p.st==='prod'?'Link coming when it is published.':'Shared on request.'}</p>`}</article>
+<div class="pn">${pv?`<a href="#p-${pv.id}">← ${esc(pv.t)}</a>`:'<span></span>'}${nx?`<a href="#p-${nx.id}">${esc(nx.t)} →</a>`:''}</div>`,'home']},
+agents(){return [`<a class="back" href="#home">← All projects</a><h1>AI agents</h1><p>The agents I build will be listed here, each with a live demo on Hugging Face Spaces. None is published yet.</p>
+<h2>Each agent page will show</h2><ul class="plain"><li>What the agent does, and for whom</li><li>The models and apps it uses</li><li>Its safeguards: what data it never keeps, and where a person approves</li><li>A live demo and a short video</li><li>What it changed: time saved or people reached</li></ul>
+<h2>How a new agent goes live</h2><ol class="plain"><li>I build and test it with Claude</li><li>I publish a demo on Hugging Face Spaces</li><li>I add its page here</li></ol>`,'agents']},
+about(){return [`<a class="back" href="#home">← All projects</a><h1>About</h1><p>I'm Moni Gupta, an AI transformation lead with 12+ years across EdTech, legal tech and public programs. I lead AI rollouts, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer.</p>
+<h2>Education and certifications</h2><ul class="plain"><li>M.A. English Literature, Gold Medalist, Rohilkhand University</li><li>LL.M., Intellectual and Industrial Property, GGS Indraprastha University, 2024–2026</li><li>PG Diploma in Cyber Law, Indian Law Institute, 2022–2023</li><li>Google Certified Educator, Levels 1 and 2</li><li>Responsible AI, MIT Online</li><li>Generative AI and LLMs; Leadership, HarvardX</li><li>Mentor of Change, Atal Innovation Mission, NITI Aayog</li></ul>
+<h2>Elsewhere</h2><ul class="plain"><li><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a></li><li><a href="https://claude.ai/artifact/FYVsM8jBJGMhrqmp52J7kp">Portfolio</a></li><li><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a></li><li><a href="https://www.instagram.com/gmoni_aiguide/">Instagram</a></li></ul>`,'about']}
+};
+const nav=document.getElementById('nav'),main=document.getElementById('main');
+function route(){const h=location.hash.slice(1)||'home';let r=null;
+if(h.startsWith('p-'))r=V.proj(h.slice(2));else if(h==='agents'||h==='about'||h==='home')r=V[h]();
+if(!r)r=V.home();
+main.innerHTML=r[0];nav.innerHTML=[['home','Projects'],['agents','Agents'],['about','About']].map(([k,l])=>`<a href="#${k}" class="${r[1]===k?'on':''}">${l}</a>`).join('');
+window.scrollTo(0,0);main.focus({preventScroll:true});}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
