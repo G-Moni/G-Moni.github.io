@@ -99,17 +99,17 @@ const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const SL={live:'',prod:'in progress',req:'on request'};
 const secOf=id=>SEC.find(s=>s.id===id),inSec=id=>P.filter(p=>p.s===id);
 const yr=p=>{const w=(p.w||'').split(' · ')[0];const m=w.match(/(\d{4})(?!.*\d{4})/);const end=/present/.test(w)?'now':'';const ys=(w.match(/\d{4}/g)||[]);return ys.length?(ys[0]+(end?' – present':(ys[1]&&ys[1]!==ys[0]?' – '+ys[1]:''))):''};
-const item=p=>`<li><a href="#p-${p.id}">${esc(p.t)}</a><span>${[SL[p.st],yr(p)].filter(Boolean).join(' · ')}</span></li>`;
+const item=p=>`<li><a href="#p-${p.id}">${esc(p.t)}</a><span>${SL[p.st]||''}</span></li>`;
 const V={
 home(){return [`<h1>Moni Gupta</h1>
 <p>I lead AI adoption programs for educators, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer. 12+ years across EdTech, legal tech and public programs.</p>
-<p>I am also a voice-over artist who gives the law a voice, with an LL.M. in intellectual property and a background in cyber law. <a href="#about">More</a></p>
+<p>I am also a voice-over artist who gives the law a voice, with an LL.M. in Intellectual and Industrial Property Law and a background in cyber law. <a href="#about">More</a></p>
 <p>Responsible AI comes first in all of it: consent, data protection, copyright and a human in the loop.</p>
 <div class="links"><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a><a href="https://claude.ai/artifact/FYVsM8jBJGMhrqmp52J7kp">Portfolio</a></div>
 ${SEC.map(s=>`<h2 id="${s.id}">${esc(s.name)}</h2><p class="lead2">${esc(s.lead)}</p>`+(s.groups?s.groups.map(g=>`<h3>${esc(g)}</h3><ul class="items">${inSec(s.id).filter(p=>p.g===g).map(item).join('')}</ul>`).join(''):`<ul class="items">${inSec(s.id).map(item).join('')}</ul>`)).join('')}
 <h2 id="agents-list">Agents</h2><p class="lead2">AI agents I am building. They are private for now and shared on request.</p><ul class="items"><li><a href="#agents">Agents in progress</a><span>coming soon</span></li></ul>`,'home']},
 proj(id){const p=P.find(x=>x.id===id);if(!p)return null;const it=inSec(p.s),k=it.indexOf(p),pv=it[k-1],nx=it[k+1],s=secOf(p.s);
-return [`<a class="back" href="#home">← All projects</a><article><h1>${esc(p.t)}</h1><p class="meta">${esc(s.name)}${p.w?' · '+esc(p.w):''}${SL[p.st]?' · '+SL[p.st]:''}</p>
+return [`<a class="back" href="#home">← All projects</a><article><h1>${esc(p.t)}</h1><p class="meta">${esc(s.name)}${SL[p.st]?' · '+SL[p.st]:''}</p>
 <p>${esc(p.sum)}</p>
 <h2>The problem</h2><p>${esc(p.pr)}</p>
 <h2>What I built</h2><p>${esc(p.b)}</p>
