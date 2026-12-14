@@ -104,7 +104,7 @@ home(){return [`<h1>Moni Gupta</h1>
 <p>Responsible AI comes first in all of it: consent, data protection, copyright and a human in the loop.</p>
 <div class="links"><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a><a href="https://claude.ai/artifact/FYVsM8jBJGMhrqmp52J7kp">Portfolio</a></div>
 ${SEC.map(s=>`<h2 id="${s.id}">${esc(s.name)}</h2><p class="lead2">${esc(s.lead)}</p>`+(s.groups?s.groups.map(g=>`<h3>${esc(g)}</h3><ul class="items">${inSec(s.id).filter(p=>p.g===g).map(item).join('')}</ul>`).join(''):`<ul class="items">${inSec(s.id).map(item).join('')}</ul>`)).join('')}
-<h2 id="agents-list">Agents</h2><p class="lead2">Agents I build, each with a live demo on Hugging Face Spaces.</p><ul class="items"><li><a href="#agents">None published yet. How each agent will be shown</a><span>coming</span></li></ul>`,'home']},
+<h2 id="agents-list">Agents</h2><p class="lead2">AI agents I am building. They are private for now and shared on request.</p><ul class="items"><li><a href="#agents">Agents in progress</a><span>coming soon</span></li></ul>`,'home']},
 proj(id){const p=P.find(x=>x.id===id);if(!p)return null;const it=inSec(p.s),k=it.indexOf(p),pv=it[k-1],nx=it[k+1],s=secOf(p.s);
 return [`<a class="back" href="#home">← All projects</a><article><h1>${esc(p.t)}</h1><p class="meta">${esc(s.name)}${p.w?' · '+esc(p.w):''}${SL[p.st]?' · '+SL[p.st]:''}</p>
 <p>${esc(p.sum)}</p>
@@ -114,8 +114,7 @@ ${p.o?`<h2>Outcome</h2><ul class="plain">${p.o.map(x=>`<li>${esc(x)}</li>`).join
 ${p.tools?`<h2>Tools</h2><p>${p.tools.map(esc).join(', ')}</p>`:''}
 <h2>Links</h2>${p.l?`<ul class="plain">${p.l.map(x=>`<li><a href="${esc(x.u)}">${esc(x.l)}</a></li>`).join('')}</ul>`:`<p class="small">${p.st==='prod'?'Link coming when it is published.':'Shared on request.'}</p>`}</article>
 <div class="pn">${pv?`<a href="#p-${pv.id}">← ${esc(pv.t)}</a>`:'<span></span>'}${nx?`<a href="#p-${nx.id}">${esc(nx.t)} →</a>`:''}</div>`,'home']},
-agents(){return [`<a class="back" href="#home">← All projects</a><h1>AI agents</h1><p>The agents I build will be listed here, each with a live demo on Hugging Face Spaces. None is published yet.</p>
-<h2>Each agent page will show</h2><ul class="plain"><li>What the agent does, and for whom</li><li>The models and apps it uses</li><li>Its safeguards: what data it never keeps, and where a person approves</li><li>A live demo and a short video</li><li>What it changed: time saved or people reached</li></ul>
+agents(){return [`<a class="back" href="#home">← All projects</a><h1>AI agents</h1><p>I am building AI agents. They are private for now and shared on request. Each one is published here, with a live demo, once it is ready.</p>
 <h2>How a new agent goes live</h2><ol class="plain"><li>I build and test it with AI tools</li><li>I publish a demo on Hugging Face Spaces</li><li>I add its page here</li></ol>`,'agents']},
 about(){return [`<a class="back" href="#home">← All projects</a><h1>About</h1><p>I'm Moni Gupta, an AI transformation lead with 12+ years across EdTech, legal tech and public programs. I lead AI rollouts, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer.</p>
 <h2>Education and certifications</h2><ul class="plain"><li>M.A. English Literature, Gold Medalist, Rohilkhand University</li><li>LL.M., Intellectual and Industrial Property, GGS Indraprastha University, 2024–2026</li><li>PG Diploma in Cyber Law, Indian Law Institute, 2022–2023</li><li>Google Certified Educator, Levels 1 and 2</li><li>Responsible AI, MIT Online</li><li>Generative AI and LLMs; Leadership, HarvardX</li><li>Mentor of Change, Atal Innovation Mission, NITI Aayog</li></ul>
