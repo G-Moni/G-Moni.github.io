@@ -42,7 +42,7 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a href="#home">Moni Gupta</a><nav id="nav" aria-label="Pages"></nav></header>
+<header class="top"><a href="#home" id="brand">Moni Gupta</a><nav id="nav" aria-label="Pages"></nav></header>
 <main id="main" tabindex="-1"></main>
 <footer>Every project keeps people first: consent, data protection, copyright and a human checking the output. AI disclosure: built with AI, without writing code.</footer>
 </div>
@@ -121,13 +121,13 @@ agents(){return [`<a class="back" href="#home">← All projects</a><h1>AI agents
 <h2>How a new agent goes live</h2><ol class="plain"><li>I build and test it with AI tools</li><li>I publish a demo on Hugging Face Spaces</li><li>I add its page here</li></ol>`,'agents']},
 about(){return [`<a class="back" href="#home">← All projects</a><h1>About</h1><p>I'm Moni Gupta, an AI transformation lead with 12+ years across EdTech, legal tech and public programs. I lead AI adoption programs for educators, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer.</p>
 
-<h2>Elsewhere</h2><ul class="plain"><li><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a></li><li></li><li><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a></li><li><a href="https://www.instagram.com/gmoni_aiguide/">Instagram</a></li></ul>`,'about']}
+<h2>Elsewhere</h2><ul class="plain"><li><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a></li><li><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a></li><li><a href="https://www.instagram.com/gmoni_aiguide/">Instagram</a></li></ul>`,'about']}
 };
 const nav=document.getElementById('nav'),main=document.getElementById('main');
 function route(){const h=location.hash.slice(1)||'home';let r=null;
 if(h.startsWith('p-'))r=V.proj(h.slice(2));else if(h==='agents'||h==='about'||h==='home')r=V[h]();
 if(!r)r=V.home();
-main.innerHTML=r[0];nav.innerHTML=[['home','Projects'],['agents','Agents'],['about','About']].map(([k,l])=>`<a href="#${k}" class="${r[1]===k?'on':''}">${l}</a>`).join('');
+main.innerHTML=r[0];{const bd=document.getElementById('brand');if(bd&&bd.style)bd.style.visibility=r[1]==='home'?'hidden':'visible';}nav.innerHTML=[['home','Projects'],['agents','Agents'],['about','About']].map(([k,l])=>`<a href="#${k}" class="${r[1]===k?'on':''}">${l}</a>`).join('');
 window.scrollTo(0,0);main.focus({preventScroll:true});}
 addEventListener('hashchange',route);route();
 }
