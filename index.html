@@ -108,9 +108,11 @@ const item=p=>`<li><a href="#p-${p.id}">${esc(p.t)}</a><span>${SL[p.st]||''}</sp
 const V={
 home(){return [`<h1>Moni Gupta</h1>
 <p class="tagline"><span>AI Literacy</span> | <span>Beneficial Deployment</span> | <span>Generative AI</span></p>
-<p>I lead AI adoption programs for educators, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer. 12+ years across EdTech, legal tech and public programs.</p>
-<p>I am also a passionate voice-over artist who gives creators' rights and online safety a voice. <a href="#about">More</a></p>
-<p>Responsible AI comes first in all of it: consent, data protection, copyright and a human in the loop.</p>
+<p>Exploring how the beneficial deployment of generative AI, multilingual models and AI agents can transform education, improve enterprise workflows and support underserved communities across India.</p>
+<p>I have 12+ years of experience across EdTech, legal tech and social impact.</p>
+<p>I lead AI adoption programs for educators and guide people through their first experience with AI. I love writing about AI law and build working tools as a non-developer.</p>
+<p>I'm a passionate voice-over artist who gives creators' rights a voice. <a href="#about">More</a></p>
+<p>Responsible AI comes first in everything I do. I prioritise consent, data protection, copyright and human oversight.</p>
 <div class="links"><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a><span aria-hidden="true">|</span><a href="https://github.com/G-Moni">GitHub</a><span aria-hidden="true">|</span><a href="https://huggingface.co/G-moni">Hugging Face</a><span aria-hidden="true">|</span><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a></div>
 ${SEC.map(s=>`<h2 id="${s.id}">${esc(s.name)}</h2><p class="lead2">${esc(s.lead)}</p>`+(s.groups?s.groups.map(g=>`<h3>${esc(g)}</h3><ul class="items">${inSec(s.id).filter(p=>p.g===g).map(item).join('')}</ul>`).join(''):`<ul class="items">${inSec(s.id).map(item).join('')}</ul>`)).join('')}
 <h2 id="agents-list">Agents</h2><p class="lead2">11 AI agents I built as a non-developer, each with a live demo on Hugging Face. <a href="#agents">How I build them</a></p><ul class="items">${AG.map(a=>`<li><a href="${esc(a.u)}">${esc(a.t)}</a><span>live demo</span></li>`).join('')}</ul>`,'home']},
@@ -125,7 +127,11 @@ ${p.tools?`<h2>Tools</h2><p>${p.tools.map(esc).join(', ')}</p>`:''}
 <div class="pn">${pv?`<a href="#p-${pv.id}">← ${esc(pv.t)}</a>`:'<span></span>'}${nx?`<a href="#p-${nx.id}">${esc(nx.t)} →</a>`:''}</div>`,'home']},
 agents(){return [`<a class="back" href="#home">← All projects</a><h1>AI agents</h1><p>I build AI agents for everyday work in India, as a non-developer. Each one has a live demo on Hugging Face, with sample inputs and its full instructions.</p><h2>Live on Hugging Face</h2><ul class="plain">${AG.map(a=>`<li><a href="${esc(a.u)}">${esc(a.t)}</a>: ${esc(a.d)}</li>`).join('')}</ul><p class="small">All 11 are also on my <a href="https://huggingface.co/G-moni">Hugging Face profile</a>.</p>
 <h2>How a new agent goes live</h2><ol class="plain"><li>I build and test it with AI tools</li><li>I publish a demo on Hugging Face Spaces</li><li>I add its page here</li></ol>`,'agents']},
-about(){return [`<a class="back" href="#home">← All projects</a><h1>About</h1><p>I'm Moni Gupta, an AI transformation lead with 12+ years across EdTech, legal tech and public programs. I lead AI adoption programs for educators, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer.</p>
+about(){return [`<a class="back" href="#home">← All projects</a><h1>About</h1><p>I'm Moni Gupta, an AI transformation lead with 12+ years of experience across EdTech, legal tech and social impact.</p>
+<p>Exploring how the beneficial deployment of generative AI, multilingual models and AI agents can transform education, improve enterprise workflows and support underserved communities across India.</p>
+<p>I lead AI adoption programs for educators and guide people through their first experience with AI. I love writing about AI law and build working tools as a non-developer.</p>
+<p>I'm a passionate voice-over artist who gives creators' rights a voice.</p>
+<p>Responsible AI comes first in everything I do. I prioritise consent, data protection, copyright and human oversight.</p>
 
 <h2>Elsewhere</h2><ul class="plain"><li><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a></li><li><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a></li><li><a href="https://www.instagram.com/gmoni_aiguide/">Instagram</a></li></ul>`,'about']}
 };
