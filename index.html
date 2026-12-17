@@ -102,10 +102,10 @@ const P=[
 ];
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const AG=[{"u": "https://huggingface.co/spaces/G-moni/contract-risk-reviewer", "t": "Contract Risk Reviewer", "d": "Flags risky NDA and MSA clauses under Indian law"}, {"u": "https://huggingface.co/spaces/G-moni/dpdp-readiness-checker", "t": "DPDP Readiness Checker", "d": "Checks a business process against India's DPDP Act"}, {"u": "https://huggingface.co/spaces/G-moni/ai-use-case-risk-classifier", "t": "AI Use-Case Risk Classifier", "d": "First-pass EU AI Act risk tier with an India view"}, {"u": "https://huggingface.co/spaces/G-moni/ad-claims-compliance-agent", "t": "Ad Claims Compliance Agent", "d": "Checks ad claims against the ASCI Code before launch"}, {"u": "https://huggingface.co/spaces/G-moni/hr-policy-qa-agent", "t": "HR Policy Q&A Agent", "d": "Answers employee questions only from your HR policy"}, {"u": "https://huggingface.co/spaces/G-moni/meeting-to-action-agent", "t": "Meeting-to-Action Agent", "d": "Turns meeting notes into actions and a follow-up email"}, {"u": "https://huggingface.co/spaces/G-moni/rfp-and-proposal-drafter", "t": "RFP and Proposal Drafter", "d": "Drafts a compliance matrix and outline from an Indian RFP"}, {"u": "https://huggingface.co/spaces/G-moni/recruiter-screening-agent", "t": "Recruiter Screening Agent", "d": "Skills-only CV screening with bias guardrails"}, {"u": "https://huggingface.co/spaces/G-moni/customer-support-triage-agent", "t": "Customer Support Triage Agent", "d": "Sorts tickets by urgency and drafts first replies"}, {"u": "https://huggingface.co/spaces/G-moni/onboarding-and-learning-path-coach", "t": "Onboarding and Learning-Path Coach", "d": "Builds a 30-60-90 day onboarding and learning plan"}, {"u": "https://huggingface.co/spaces/G-moni/market-and-competitor-brief-agent", "t": "Market and Competitor Brief Agent", "d": "One-page Indian market and competitor brief"}];
-const SL={live:'',prod:'on request',req:'on request'};
+const SL={live:'',prod:'',req:''};
 const secOf=id=>SEC.find(s=>s.id===id),inSec=id=>P.filter(p=>p.s===id);
 const yr=p=>{const w=(p.w||'').split(' · ')[0];const m=w.match(/(\d{4})(?!.*\d{4})/);const end=/present/.test(w)?'now':'';const ys=(w.match(/\d{4}/g)||[]);return ys.length?(ys[0]+(end?' – present':(ys[1]&&ys[1]!==ys[0]?' – '+ys[1]:''))):''};
-const item=p=>`<li><a href="#p-${p.id}">${esc(p.t)}</a><span>${SL[p.st]||''}</span></li>`;
+const item=p=>`<li><a href="#p-${p.id}">${esc(p.t)}</a></li>`;
 const V={
 home(){return [`<div class="who"><img src="moni.jpg" alt="Moni Gupta" width="84" height="84"><h1>Moni Gupta</h1></div>
 <p class="tagline"><span>Responsible AI in Education</span> | <span>Beneficial Deployment</span> | <span>Data Protection</span></p>
@@ -122,7 +122,7 @@ return [`<a class="back" href="#home">← All projects</a><article><h1>${esc(p.t
 <h2>What I built</h2><p>${esc(p.b)}</p>
 ${p.o?`<h2>Outcome</h2><ul class="plain">${p.o.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
 ${p.tools?`<h2>Tools</h2><p>${p.tools.map(esc).join(', ')}</p>`:''}
-<h2>Links</h2>${p.l?`<ul class="plain">${p.l.map(x=>`<li><a href="${esc(x.u)}">${esc(x.l)}</a></li>`).join('')}</ul>`:`<p class="small">${p.st==='prod'?'Link coming when it is published.':'Shared on request.'}</p>`}</article>
+<h2>Links</h2>${p.l?`<ul class="plain">${p.l.map(x=>`<li><a href="${esc(x.u)}">${esc(x.l)}</a></li>`).join('')}</ul>`:`<p class="small">Link coming soon.</p>`}</article>
 <div class="pn">${pv?`<a href="#p-${pv.id}">← ${esc(pv.t)}</a>`:'<span></span>'}${nx?`<a href="#p-${nx.id}">${esc(nx.t)} →</a>`:''}</div>`,'home']},
 agents(){return [`<a class="back" href="#home">← All projects</a><h1>AI agents</h1><p>I build AI agents for everyday work in India, as a non-developer. Each one has a live demo on Hugging Face, with sample inputs and its full instructions.</p><h2>Live on Hugging Face</h2><ul class="plain">${AG.map(a=>`<li><a href="${esc(a.u)}">${esc(a.t)}</a>: ${esc(a.d)}</li>`).join('')}</ul><p class="small">All 11 are also on my <a href="https://huggingface.co/G-moni">Hugging Face profile</a>.</p>
 <h2>How a new agent goes live</h2><ol class="plain"><li>I build and test it with AI tools</li><li>I publish a demo on Hugging Face Spaces</li><li>I add its page here</li></ol>`,'agents']},
