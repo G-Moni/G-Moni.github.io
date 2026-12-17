@@ -1,8 +1,10 @@
 # Moni Gupta
 
-I lead AI adoption programs for educators and AI literacy initiatives for people who have never used AI. I write about AI law and build working tools as a non-developer.
+Responsible AI in Education | Beneficial Deployment | Data Protection
 
-Exploring how Generative AI, multilingual models and AI agents can transform education, enterprise workflows and underserved communities across India through beneficial deployment.
+I lead AI adoption programs for educators, train people who have never used AI, write about AI law, and build working tools as a non-developer. 12+ years across EdTech, legal tech and social impact.
+
+I work on beneficial deployment: bringing Generative AI, multilingual models and AI agents to education, enterprises and underserved communities across India.
 
 Programs, teaching, writing, voice and media, apps and tools, and AI agents.
 
