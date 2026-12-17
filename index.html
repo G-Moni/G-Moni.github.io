@@ -107,9 +107,9 @@ const yr=p=>{const w=(p.w||'').split(' · ')[0];const m=w.match(/(\d{4})(?!.*\d{
 const item=p=>`<li><a href="#p-${p.id}">${esc(p.t)}</a><span>${SL[p.st]||''}</span></li>`;
 const V={
 home(){return [`<h1>Moni Gupta</h1>
-<p class="tagline"><span>AI Literacy</span> | <span>Beneficial Deployment</span> | <span>Generative AI</span></p>
+<p class="tagline"><span>Responsible AI Adoption, Education</span> | <span>Beneficial Deployment</span> | <span>Data Protection &amp; Copyright</span></p>
 <p>I lead AI adoption programs for educators, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer. 12+ years across EdTech, legal tech and public programs.</p>
-<p>I am also a passionate voice-over artist who gives creators' rights and online safety a voice. <a href="#about">More</a></p>
+<p>I am also a passionate voice-over artist who gives creators' rights a voice. <a href="#about">More</a></p>
 <p>Responsible AI comes first in all of it: consent, data protection, copyright and a human in the loop.</p>
 <div class="links"><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a><span aria-hidden="true">|</span><a href="https://github.com/G-Moni">GitHub</a><span aria-hidden="true">|</span><a href="https://huggingface.co/G-moni">Hugging Face</a><span aria-hidden="true">|</span><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a></div>
 ${SEC.map(s=>`<h2 id="${s.id}">${esc(s.name)}</h2><p class="lead2">${esc(s.lead)}</p>`+(s.groups?s.groups.map(g=>`<h3>${esc(g)}</h3><ul class="items">${inSec(s.id).filter(p=>p.g===g).map(item).join('')}</ul>`).join(''):`<ul class="items">${inSec(s.id).map(item).join('')}</ul>`)).join('')}
