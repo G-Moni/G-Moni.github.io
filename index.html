@@ -107,8 +107,8 @@ const yr=p=>{const w=(p.w||'').split(' · ')[0];const m=w.match(/(\d{4})(?!.*\d{
 const item=p=>`<li><a href="#p-${p.id}">${esc(p.t)}</a><span>${SL[p.st]||''}</span></li>`;
 const V={
 home(){return [`<h1>Moni Gupta</h1>
-<p class="tagline"><span>Responsible AI Adoption, Education</span> | <span>Beneficial Deployment</span> | <span>Data Protection &amp; Copyright</span></p>
-<p>I lead AI adoption programs for educators, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer. 12+ years across EdTech, legal tech and public programs.</p>
+<p class="tagline"><span>Responsible AI in Education</span> | <span>Beneficial Deployment</span> | <span>Data Protection</span></p>
+<p>I lead AI adoption programs for educators, train people who have never used AI, write about AI law, and build working tools as a non-developer. 12+ years across EdTech, legal tech and social impact.</p>
 <p>I am also a passionate voice-over artist who gives creators' rights a voice. <a href="#about">More</a></p>
 <p>Responsible AI comes first in all of it: consent, data protection, copyright and a human in the loop.</p>
 <div class="links"><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a><span aria-hidden="true">|</span><a href="https://github.com/G-Moni">GitHub</a><span aria-hidden="true">|</span><a href="https://huggingface.co/G-moni">Hugging Face</a><span aria-hidden="true">|</span><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a></div>
@@ -125,7 +125,7 @@ ${p.tools?`<h2>Tools</h2><p>${p.tools.map(esc).join(', ')}</p>`:''}
 <div class="pn">${pv?`<a href="#p-${pv.id}">← ${esc(pv.t)}</a>`:'<span></span>'}${nx?`<a href="#p-${nx.id}">${esc(nx.t)} →</a>`:''}</div>`,'home']},
 agents(){return [`<a class="back" href="#home">← All projects</a><h1>AI agents</h1><p>I build AI agents for everyday work in India, as a non-developer. Each one has a live demo on Hugging Face, with sample inputs and its full instructions.</p><h2>Live on Hugging Face</h2><ul class="plain">${AG.map(a=>`<li><a href="${esc(a.u)}">${esc(a.t)}</a>: ${esc(a.d)}</li>`).join('')}</ul><p class="small">All 11 are also on my <a href="https://huggingface.co/G-moni">Hugging Face profile</a>.</p>
 <h2>How a new agent goes live</h2><ol class="plain"><li>I build and test it with AI tools</li><li>I publish a demo on Hugging Face Spaces</li><li>I add its page here</li></ol>`,'agents']},
-about(){return [`<a class="back" href="#home">← All projects</a><h1>About</h1><p>I'm Moni Gupta, an AI transformation lead with 12+ years across EdTech, legal tech and public programs. I lead AI adoption programs for educators, teach AI to people who have never used it, write about AI law, and build working tools as a non-developer.</p>
+about(){return [`<a class="back" href="#home">← All projects</a><h1>About</h1><p>I'm Moni Gupta, an AI transformation lead with 12+ years across EdTech, legal tech and social impact. I lead AI adoption programs for educators, train people who have never used AI, write about AI law, and build working tools as a non-developer.</p><p>I work on beneficial deployment: bringing Generative AI, multilingual models and AI agents to education, enterprises and underserved communities across India.</p>
 
 <h2>Elsewhere</h2><ul class="plain"><li><a href="https://www.linkedin.com/in/gmoni55ai">LinkedIn</a></li><li><a href="https://www.youtube.com/@gmoni_aiguide">YouTube</a></li><li><a href="https://www.instagram.com/gmoni_aiguide/">Instagram</a></li></ul>`,'about']}
 };
