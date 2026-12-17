@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moni Gupta | AI Portfolio</title>
+<title>Moni Gupta</title>
 <meta name="claude:search" content="A minimal, text-first personal website in the style AI company leaders use for their own sites: a name, a short bio, then plain lists of projects by area, each linking to its own page with the problem, what was built, tools, outcome and links. Quiet serif type on off-white, no images.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,7 +47,7 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a href="#home" id="brand">Moni Gupta | AI Portfolio</a><nav id="nav" aria-label="Pages"></nav></header>
+<header class="top"><a href="#home" id="brand">Moni Gupta</a><nav id="nav" aria-label="Pages"></nav></header>
 <main id="main" tabindex="-1"></main>
 <footer>Every project keeps people first: consent, data protection, copyright and a human checking the output. AI disclosure: built with AI, without writing code.</footer>
 </div>
@@ -134,7 +134,7 @@ const nav=document.getElementById('nav'),main=document.getElementById('main');
 function route(){const h=location.hash.slice(1)||'home';let r=null;
 if(h.startsWith('p-'))r=V.proj(h.slice(2));else if(h==='agents'||h==='about'||h==='home')r=V[h]();
 if(!r)r=V.home();
-main.innerHTML=r[0];nav.innerHTML=[['home','Projects'],['agents','Agents'],['about','About']].map(([k,l])=>`<a href="#${k}" class="${r[1]===k?'on':''}">${l}</a>`).join('');
+main.innerHTML=r[0];document.getElementById('brand').style.visibility=r[1]==='home'?'hidden':'visible';nav.innerHTML=[['home','Projects'],['agents','Agents'],['about','About']].map(([k,l])=>`<a href="#${k}" class="${r[1]===k?'on':''}">${l}</a>`).join('');
 window.scrollTo(0,0);main.focus({preventScroll:true});}
 addEventListener('hashchange',route);route();
 }

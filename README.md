@@ -1,4 +1,4 @@
-# Moni Gupta | AI Portfolio
+# Moni Gupta
 
 I lead AI adoption programs for educators and AI literacy initiatives for people who have never used AI. I write about AI law and build working tools as a non-developer.
 
